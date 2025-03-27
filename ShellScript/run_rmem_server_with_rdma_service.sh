@@ -1,7 +1,7 @@
 #! /bin/bash
 
-
-
+JAVA_HOME=/home/xiaojiawei/jdks/jdk-12.0.2
+SEMERU_HOME=/home/xiaojiawei/eval-semeru/Semeru-dev
 
 ### Testcase
 if [ -z "${HOME}"  ]
@@ -77,7 +77,7 @@ compressedOop="no"
 
 # heap is a self defined Xlog tag.
 #logOpt="-Xlog:heap=debug,gc=debug,gc+marking=debug,gc+remset=debug,gc+ergo+cset=debug,gc+bot=debug,gc+workgang=trace,workgang=debug,gc+task=debug,os+thread=debug
-logOpt="-Xlog:semeru=${logLevel},semeru+rdma=${logLevel},semeru+alloc=${logLevel},semeru+mem_trace=${logLevel}"
+logOpt="-Xlog:gc*=info,semeru=${logLevel},semeru+rdma=${logLevel},semeru+alloc=${logLevel},semeru+mem_trace=${logLevel}:gc.log"
 
 SpecialOpts=" -XX:MetaspaceSize=0x10000000"
 
