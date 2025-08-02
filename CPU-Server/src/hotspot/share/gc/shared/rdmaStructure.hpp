@@ -584,7 +584,7 @@ public :
   // Real content, the flexible array.
   // [x] Do we need to declare the base as volatile also
   //  => Any variable pointed by volatile pointers are treated as volatile variables. 
-  volatile uint32_t one_sided_rdma_write_check_flags_base[]; 
+  volatile uint32_t* one_sided_rdma_write_check_flags_base;
 
   // functions
   

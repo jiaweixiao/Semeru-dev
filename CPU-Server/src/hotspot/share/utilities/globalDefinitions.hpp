@@ -115,12 +115,12 @@
 // CPU Server specific Macros
 //
 
-#define RDMA_WRITE_SIGNAL 333,0x3
-#define RDMA_WRITE  333,0x2
-#define RDMA_READ   333,0x1
+#define RDMA_WRITE_SIGNAL 451,0x3
+#define RDMA_WRITE        451,0x2
+#define RDMA_READ         451,0x1
 
-#define SYS_SWAP_STAT_RESET			335
-#define SYS_NUM_SWAP_OUT_PAGES	336
+#define SYS_SWAP_STAT_RESET			452
+#define SYS_NUM_SWAP_OUT_PAGES	453
 
 
 #define MAX_CSERVER_CSET_LENGTH 14
